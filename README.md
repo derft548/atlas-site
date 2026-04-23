@@ -1,1 +1,1 @@
-hello 
+yazılım alex
